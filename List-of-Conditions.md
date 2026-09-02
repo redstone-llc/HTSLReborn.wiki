@@ -486,8 +486,8 @@ hasTeam <team>
 
 | Parameter | Type | Description |
 | --------- | ---- | ------------|
-| identifier | [String](https://github.com/redstone-llc/HTSLReborn-Wiki/blob/main/List-of-Parameter-Types.md#string) | Variable name |
 | team | [String](https://github.com/redstone-llc/HTSLReborn-Wiki/blob/main/List-of-Parameter-Types.md#string) | Team name |
+| identifier | [String](https://github.com/redstone-llc/HTSLReborn-Wiki/blob/main/List-of-Parameter-Types.md#string) | Variable name |
 | operator | [Conditional Operator](https://github.com/redstone-llc/HTSLReborn/wiki/List-of-Parameter-Types#conditional-operator) | The method of comparison |
 | value | [Value](https://github.com/redstone-llc/HTSLReborn-Wiki/blob/main/List-of-Parameter-Types.md#value) | Value to compare against |
 | fallback | [Value](https://github.com/redstone-llc/HTSLReborn-Wiki/blob/main/List-of-Parameter-Types.md#value) | Default value if unset |
@@ -495,7 +495,7 @@ hasTeam <team>
 **Syntax**
 
 ```
-teamvar <identifier> <team> <operator> <value> <fallback>
+teamvar <team> <identifier> <operator> <value> <fallback>
 ```
 
 <br>
